@@ -1,0 +1,22 @@
+@charset "utf-8";
+
+body{
+	background-color: lightgoldenrodyellow;
+}
+
+}
+
+h2 {
+	text-decoration: underline wavy gold 5px;
+	color: aqua;
+	 letter-spacing: -2px;
+	word-spacing: 5px;
+	text-shadow: 2px 2px 5px white;
+	
+}
+img {
+  display: block;
+  margin: auto;
+	border: dotted 5px white;
+  width: 50%;
+}
